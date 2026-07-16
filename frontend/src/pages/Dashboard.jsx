@@ -10,7 +10,7 @@ import { useAuth } from "../context/AuthContext";
 // Step 2: Import the toast function
 import { toast } from "react-toastify";
 
-const socket = io("http://localhost:5000");
+const socket = io(import.meta.env.VITE_API_URL.replace("/api", ""));
 const COLORS = ["#ef4444", "#f97316", "#eab308", "#3b82f6", "#8b5cf6", "#22c55e"];
 const TYPE_COLORS = { all: "#06b6d4", accident: "#ef4444", roadblock: "#f97316", congestion: "#eab308", diversion: "#3b82f6", construction: "#8b5cf6", signal_failure: "#22c55e" };
 

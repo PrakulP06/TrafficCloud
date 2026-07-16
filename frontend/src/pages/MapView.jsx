@@ -15,7 +15,7 @@ import L from "leaflet";
 // Step 2: Import the toast function
 import { toast } from "react-toastify";
 
-const socket = io("http://localhost:5000");
+const socket = io(import.meta.env.VITE_API_URL.replace("/api", ""));
 
 const markerColors = {
   accident: "red",
