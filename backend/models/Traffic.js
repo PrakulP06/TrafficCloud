@@ -12,6 +12,19 @@ const trafficSchema = new mongoose.Schema(
       required: true,
     },
 
+    incidentType: {
+      type: String,
+      enum: [
+        "accident",
+        "roadblock",
+        "congestion",
+        "diversion",
+        "construction",
+        "signal_failure",
+      ],
+      default: "congestion",
+    },
+
     severity: {
       type: String,
       enum: ["low", "medium", "high"],
@@ -34,15 +47,26 @@ const trafficSchema = new mongoose.Schema(
       type: mongoose.Schema.Types.ObjectId,
       ref: "User",
     },
+
+    resolved: {
+      type: Boolean,
+      default: false,
+    },
+
+    resolvedBy: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+    },
+
+    resolvedAt: {
+      type: Date,
+    },
   },
   {
-    timestamps: true,
+    timestamps: true, // Automatically manages createdAt and updatedAt
   }
 );
 
-const Traffic = mongoose.model(
-  "Traffic",
-  trafficSchema
-);
+const Traffic = mongoose.model("Traffic", trafficSchema);
 
 export default Traffic;
