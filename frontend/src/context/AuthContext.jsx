@@ -9,6 +9,7 @@ export const AuthProvider = ({ children }) => {
   useEffect(() => {
     try {
       const storedUser = localStorage.getItem("traffic_user");
+
       if (storedUser) {
         setUser(JSON.parse(storedUser));
       }
@@ -30,11 +31,17 @@ export const AuthProvider = ({ children }) => {
     localStorage.removeItem("traffic_token");
     localStorage.removeItem("traffic_user");
     setUser(null);
-    window.location.replace("/login");
   };
 
   return (
-    <AuthContext.Provider value={{ user, login, logout, isLoaded }}>
+    <AuthContext.Provider
+      value={{
+        user,
+        login,
+        logout,
+        isLoaded,
+      }}
+    >
       {children}
     </AuthContext.Provider>
   );
