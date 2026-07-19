@@ -33,19 +33,7 @@ https://traffic-cloud-seven.vercel.app
 
 https://your-render-url.onrender.com
 
----
-
-# 📸 Screenshots
-
-| Home | Dashboard |
-|------|-----------|
-| Add Screenshot | Add Screenshot |
-
-| Traffic Map | User Management |
-|-------------|----------------|
-| Add Screenshot | Add Screenshot |
-
----
+--
 
 # 📖 Table of Contents
 
