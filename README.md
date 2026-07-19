@@ -7,7 +7,6 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-brightgreen)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-Real--Time-black)
 ![JWT](https://img.shields.io/badge/Auth-JWT-orange)
-![License](https://img.shields.io/badge/License-MIT-blue)
 
 TrafficCloud is a cloud-native web application that enables **real-time traffic information sharing** between Traffic Authorities, Administrators, and the general public.
 
