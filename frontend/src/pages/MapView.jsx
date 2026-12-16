@@ -59,7 +59,7 @@ const MapView = () => {
   });
 
   const fetchTraffic = async () => {
-    try { const response = await API.get("/traffic"); setTraffic(response.data); } 
+    try { const response = await API.get("/traffic"); setTraffic(response.data.data ?? response.data); }
     catch (error) { console.log(error); }
   };
 

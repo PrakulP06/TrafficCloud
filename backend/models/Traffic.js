@@ -67,6 +67,10 @@ const trafficSchema = new mongoose.Schema(
   }
 );
 
+trafficSchema.index({ createdAt: -1 });
+trafficSchema.index({ resolved: 1, severity: 1, status: 1 });
+trafficSchema.index({ incidentType: 1, createdAt: -1 });
+
 const Traffic = mongoose.model("Traffic", trafficSchema);
 
 export default Traffic;

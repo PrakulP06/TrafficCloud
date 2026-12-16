@@ -36,7 +36,7 @@ function Dashboard() {
   const [editData, setEditData] = useState({ title: "", description: "", incidentType: "accident", severity: "low", status: "slow" });
   const [formData, setFormData] = useState({ title: "", description: "", incidentType: "accident", severity: "low", status: "slow", location: { lat: 28.6139, lng: 77.2090, address: "New Delhi" } });
 
-  const fetchTraffic = async () => { try { const res = await API.get("/traffic"); setTraffic(res.data); } catch (e) { console.log(e); } };
+  const fetchTraffic = async () => { try { const res = await API.get("/traffic"); setTraffic(res.data.data ?? res.data); } catch (e) { console.log(e); } };
 
   useEffect(() => {
     fetchTraffic();

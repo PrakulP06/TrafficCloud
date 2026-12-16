@@ -335,6 +335,18 @@ PUT /api/traffic/:id
 DELETE /api/traffic/:id
 ```
 
+Incident listing supports pagination and server-side filters:
+
+```
+GET /api/traffic?page=1&limit=20&severity=high&status=blocked&incidentType=accident&resolved=false
+```
+
+The response contains `data` and `pagination` fields. Health and database readiness:
+
+```
+GET /health
+```
+
 Users
 
 ```
